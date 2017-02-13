@@ -1,1 +1,0 @@
-ApiMedic Portal: https://apimedic.net/mysymptomchecker/
