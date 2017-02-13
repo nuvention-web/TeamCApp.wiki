@@ -5,6 +5,11 @@ The Team C Project is an application built to serve as a tool for more efficient
 To run the code:
 
 Clone the repository: git clone https://github.com/nuvention-web/TeamCApp.git
-Have MongoDB installed, run: mongod
+
+Have MongoDB and Node installed.
+
+In Terminal run: mongod
+
 Inside the TeamCApp: npm start
+
 Open up localhost:3000
