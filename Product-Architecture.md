@@ -1,1 +1,1 @@
-! [images/Product Architecture]
+[[images|Product Architecture]]
