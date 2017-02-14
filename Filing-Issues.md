@@ -1,1 +1,1 @@
-.
+To file an issue, create a new issue and label it either as a bug or an enhancement. In addition add a label for the priority level (low, medium, or high) and with the estimated complexity/size of the issue (s, m, l, xl). 
