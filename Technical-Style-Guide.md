@@ -8,12 +8,10 @@ HTML files in the views folder.
 CSS files in the stylesheets folder.  
 
 **Testing**
-
 Test Angular using [Karma and Jasmine](https://docs.angularjs.org/guide/unit-testing)
 
 **Other Technical Resources**  
 [ApiMedic](https://apimedic.net/mysymptomchecker/)
-
 [MEAN app](https://thinkster.io/tutorials/mean-stack)
 
 
