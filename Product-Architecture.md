@@ -1,1 +1,1 @@
-[[images|Product Architecture.png]]
+[[images|ProductArchitecture.png]]
