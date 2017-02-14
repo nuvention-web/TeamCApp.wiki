@@ -9,7 +9,7 @@ CSS files in the stylesheets folder.
 
 **Testing**
 
-**Other Technical Resources**
+**Other Technical Resources**  
 [ApiMedic](https://apimedic.net/mysymptomchecker/)
 
 
