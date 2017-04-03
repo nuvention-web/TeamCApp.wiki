@@ -6,6 +6,7 @@ To get started:
 
 Clone the repository: https://github.com/nuvention-web/TeamCApp.git  
 Install MongoDB and Node  
-Start MongoDB with $mongod  
-Start Node with $npm start  
-Open up localhost:3000 in your web browser. 
+Start mongodb: $Mongod
+Start app: $Heroku local web
+$mongod —port 3000 —dbpath=./data
+Open up localhost:5000 in your web browser. 
